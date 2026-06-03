@@ -566,37 +566,6 @@ Engineering rules:
 
 ---
 
-## Current Scope
-
-Implemented or in progress:
-
-- Supabase authentication
-- Gmail OAuth
-- Gmail metadata sync
-- Contact graph generation
-- Interaction logging
-- Classification and extraction agent architecture
-- Connection strength scoring
-- Nudge generation
-- Nudge quality guard
-- Introduction matching
-- Meeting capture flow
-- Agent run logging
-- Privacy-oriented persistence model
-
-Planned:
-
-- Contact detail timeline
-- Nudge history and analytics
-- Introduction tracker
-- Google Calendar ingestion
-- Post-meeting capture triggers
-- Daily relationship digest
-- Mobile client
-- LinkedIn integration through approved APIs only
-
----
-
 ## Product Principle
 
 Orbit should help users become more thoughtful, reliable, and useful within their professional network.
